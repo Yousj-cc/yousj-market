@@ -320,5 +320,5 @@ Yousj Market 能解析各家应用商店的应用详情链接，并在应用内�
 
 ## 开源许可
 
-本项目基于 [Apache License 2.0](LICENSE) 许可证开源。
+本项目基于 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 许可证开源。
 Copyright (c) 2026 Yousj Market contributors.
